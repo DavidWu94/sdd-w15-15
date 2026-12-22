@@ -20,7 +20,7 @@ def test_1000_chars_is_accepted():
 def test_1001_chars_is_rejected():
     result = service.make_cards("字" * 1001, "基礎", make_fake_ask())
     assert result["ok"] is False
-    assert result["message"] == "筆記太長，請在 500 字以內。"
+    assert result["message"] == "筆記太長，請在 1000 字以內。"
 
 
 def test_ai_is_not_called_when_input_is_invalid():
