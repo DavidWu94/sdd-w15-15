@@ -25,7 +25,7 @@ def build_demo(ask):
 
     with gr.Blocks(title=APP_TITLE) as demo:
         gr.Markdown(f"# {APP_TITLE}")
-        notes = gr.Textbox(label="課堂筆記", lines=8)
+        notes = gr.Textbox(label="課堂筆記", lines=8, placeholder = 1)
         level = gr.Dropdown(choices=LEVELS, value=LEVELS[0], label="難度")
         button = gr.Button("產生卡片", variant="primary")
         output = gr.Markdown()
