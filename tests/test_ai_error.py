@@ -14,7 +14,7 @@ def test_ai_runtime_error_returns_error_message():
     result = service.make_cards("課堂筆記", "基礎", _make_failing_ask(RuntimeError("network error")))
     assert result["ok"] is False
     assert result["cards"] == []
-    assert result["message"] == "AI 呼叫失敗，請稍後再試。"
+    assert result["message"] == "AI 暫時無法回應，請稍後再試。"
 
 
 @pytest.mark.parametrize(
